@@ -83,4 +83,4 @@ I'd be happy to connect.
 [Explore my portfolio](https://smit.is-a.dev)
 
 </div>
-![Profile views](https://komarev.com/ghpvc/?username=smitgadhavi205&label=PROFILE%20VIEWS&color=7aa2f7&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=smitgadhavi205&label=VISITORS&color=7aa2f7&style=flat-square)
