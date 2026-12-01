@@ -2,7 +2,7 @@
 
 # Hi, I'm Smit Gadhavi 👋
 
-### Student. Builder. Future founder.
+### Student. Builder
 
 I enjoy turning ideas into useful digital products—from salon booking
 and contest management to AI-powered desktop assistance.
